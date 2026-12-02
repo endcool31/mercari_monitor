@@ -11,7 +11,7 @@ load_dotenv()
 
 # ==================== 設定讀取 ====================
 DISCORD_WEBHOOK_URL = os.getenv("DISCORD_WEBHOOK_URL", "").strip()
-KEYWORD = os.getenv("MONITOR_KEYWORD", "FGO パーシヴァル アクリルスタンド")
+KEYWORD = os.getenv("MONITOR_KEYWORD", "FGOパーシヴァル2022アクリルマスコット")
 MIN_PRICE = int(os.getenv("MIN_PRICE", "0"))
 MAX_PRICE = int(os.getenv("MAX_PRICE", "99999999"))
 
